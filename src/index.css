@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@plugin "daisyui";
+/* @plugin "daisyui" {
+  themes: light --winter, dark --sunset;
+} */
+@plugin "daisyui" {
+  themes: all;
+}
+
+@layer components {
+  .my-custom-style {
+    @apply mx-auto max-w-7xl px-10;
+  }
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
